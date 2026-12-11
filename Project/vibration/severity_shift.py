@@ -3,7 +3,7 @@
 Run:  .venv/Scripts/python.exe Project/vibration/severity_shift.py
 Reads the features through baselines.py (Fraunhofer via fh_study, MAFAULDA via attempts / faults) and the PCA
 projection and blocks through baselines_shm.py. Writes Project/severitydata.js (window.SEVERITY). Changes no existing
-script and no existing *data.js. Notes: Reference/notes/project-exp-severity-shift.md.
+script and no existing *data.js.
 
 PRE-REGISTRATION (written 2026-11-14, before any test row was scored by this script. Nothing below is tuned on a test
 split. Every threshold comes from healthy run-up rows or from training rows only.)

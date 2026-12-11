@@ -4,7 +4,7 @@ Run:  .venv/Scripts/python.exe Project/vibration/prevalence_study.py            
       .venv/Scripts/python.exe Project/vibration/prevalence_study.py --pilot    (2 draws, timing + checks only)
 Reads the features through baselines.py (Fraunhofer, MAFAULDA) and ottawa_study.py (Ottawa): same rows, run-ups,
 held-out-speed splits and seven from-scratch models. Writes Project/prevalencedata.js (window.PREV). Nothing in the
-existing scripts or *data.js files is changed. Notes: Reference/notes/project-exp-prevalence.md.
+existing scripts or *data.js files is changed.
 
 ---------------------------------------------------------------------------------------------------- derivation
 x (d,) a row's features at log10 speed s, class c in {h (healthy), f (fault)}.  x = mu_c(s) + e,  E[e | c, s] = 0.

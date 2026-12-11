@@ -19,7 +19,7 @@ these variables once, when it loads; if numpy is already loaded this module chan
 
 Different CPU kernels or another NumPy/OpenBLAS build can still move the net's last bits: the
 attemptdata.js and faultdata.js committed on 10/13 came from the old PC and no thread count here
-reproduces their neural-net cells (Reference/notes/comp-6630-notes.md, environment note 10/25).
+reproduces their neural-net cells.
 """
 
 import os
